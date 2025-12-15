@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人博客</title>
+    <!-- 引入Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Font Awesome图标 -->
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+<script src="index.js">  </script>
+    <!-- 链接到JavaScript中 -->
+<link rel="stylesheet" type="text/css" href="index.css">
+    <!-- 链接到css中 -->
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="sticky top-0 bg-white shadow-sm z-50">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <!-- 博主信息 -->
+            <div class="flex items-center gap-3">
+                <!-- 猫猫圆形头像 -->
+                <div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary">
+                    <img src="https://picsum.photos/id/40/200/200" alt="猫猫头像" class="w-full h-full object-cover">
+                </div>
+                <h1 class="text-xl font-bold text-primary">吴起文的博客</h1>
+            </div>
+            
+            <!-- 桌面端导航 -->
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="#home" class="nav-active py-2 px-1 font-medium">首页</a>
+                <a href="#about" class="py-2 px-1 font-medium hover:text-primary transition-colors">个人介绍</a>
+                <a href="#hobbies" class="py-2 px-1 font-medium hover:text-primary transition-colors">我的爱好</a>
+                <a href="#message" class="py-2 px-1 font-medium hover:text-primary transition-colors">留言板</a>
+            </nav>
+            
+            <!-- 移动端菜单按钮 -->
+            <button id="menuBtn" class="md:hidden text-xl text-textColor">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- 移动端导航菜单 -->
+        <div id="mobileMenu" class="md:hidden hidden bg-white border-t border-gray-100">
+            <div class="container mx-auto px-4 py-2 flex flex-col gap-3">
+                <a href="#home" class="py-2 px-1 font-medium text-primary">首页</a>
+                <a href="#about" class="py-2 px-1 font-medium hover:text-primary transition-colors">个人介绍</a>
+                <a href="#hobbies" class="py-2 px-1 font-medium hover:text-primary transition-colors">我的爱好</a>
+                <a href="#message" class="py-2 px-1 font-medium hover:text-primary transition-colors">留言板</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- 首页板块 -->
+        <section id="home" class="mb-16">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="w-full md:w-1/2">
+                    <h2 class="text-[clamp(2rem,5vw,3rem)] font-bold mb-4 text-primary">
+                        你好，我是吴起文
+                    </h2>
+                    <p class="text-lg text-gray-700 mb-6">
+                        一名大三本科生，热爱生活，乐于分享。欢迎来到我的个人博客，
+                        这里记录了我的成长点滴、兴趣爱好和生活感悟。
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#about" class="bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors">
+                            了解我 <i class="fa fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#message" class="border border-primary text-primary px-6 py-3 rounded-lg font-medium hover:bg-primary/5 transition-colors">
+                            给我留言
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 bg-white rounded-2xl p-8 card-effect">
+                    <div class="flex items-center justify-center mb-6">
+                        <div class="w-24 h-24 rounded-full overflow-hidden border-4 border-primary">
+                            <img src="https://picsum.photos/id/40/400/400" alt="猫猫头像" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-xl font-bold mb-2">吴起文</h3>
+                        <p class="text-gray-600 mb-4">大三本科生</p>
+                        <div class="grid grid-cols-2 gap-4 text-left">
+                            <div class="flex items-center gap-2">
+                                <i class="fa fa-user text-primary"></i>
+                                <span>性别：男</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa fa-ruler text-primary"></i>
+                                <span>身高：170cm</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa fa-graduation-cap text-primary"></i>
+                                <span>学校：贵州中医药大学时珍学院</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa fa-calendar text-primary"></i>
+                                <span>年级：大三</span>
+                            </div>
+                              <div class="flex items-center gap-2">
+                                <i class="fa fa-calendar text-primary"></i>
+                                <span>学号：23170404043</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 个人介绍板块 -->
+        <section id="about" class="mb-16 scroll-mt-20">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-2">个人介绍</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-sm p-8 md:p-10 card-effect">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-primary">基本信息</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <i class="fa fa-user-circle text-primary text-xl mt-1"></i>
+                                <div>
+                                    <span class="font-medium">姓名：</span>
+                                    <span>吴起文</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa fa-venus-mars text-primary text-xl mt-1"></i>
+                                <div>
+                                    <span class="font-medium">性别：</span>
+                                    <span>男</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa fa-ruler-combined text-primary text-xl mt-1"></i>
+                                <div>
+                                    <span class="font-medium">身高：</span>
+                                    <span>170cm</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa fa-graduation-cap text-primary text-xl mt-1"></i>
+                                <div>
+                                    <span class="font-medium">学校：</span>
+                                    <span>贵州中医药大学时珍学院</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa fa-book text-primary text-xl mt-1"></i>
+                                <div>
+                                    <span class="font-medium">年级：</span>
+                                    <span>本科大三</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa fa-book text-primary text-xl mt-1"></i>
+                                <div>
+                                    <span class="font-medium">学号：</span>
+                                    <span>23170404043</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-primary">自我描述</h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            我是一个性格开朗、积极向上的大三学生，对生活充满热情，对未来充满期待。
+                            在大学的学习和生活中，我不断探索自己的兴趣方向，努力提升个人能力。
+                        </p>
+                        <p class="text-gray-700 leading-relaxed">
+                            我喜欢尝试新事物，乐于接受挑战，注重团队合作，也享受独处的时光。
+                            希望通过这个博客记录自己的成长历程，也希望能和更多志同道合的朋友交流分享。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 爱好板块 -->
+        <section id="hobbies" class="mb-16 scroll-mt-20">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-2">我的爱好</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 打篮球 -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden card-effect">
+                    <div class="h-48 bg-primary/5 flex items-center justify-center">
+                        <i class="fa fa-basketball-ball text-7xl text-primary" style="font-family: 'Font Awesome 6 Free'; font-weight: 900;"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">打篮球</h3>
+                        <p class="text-gray-700">
+                            喜欢在课余时间和朋友们一起打篮球，享受运动带来的快乐。
+                            篮球不仅能锻炼身体，还能培养团队协作能力和竞争意识。
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- 打游戏 -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden card-effect">
+                    <div class="h-48 bg-primary/5 flex items-center justify-center">
+                        <i class="fa fa-gamepad text-7xl text-primary"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">打游戏</h3>
+                        <p class="text-gray-700">
+                            偶尔会玩一些休闲游戏放松心情，喜欢和朋友联机游戏，
+                            游戏是很好的社交方式，也能锻炼反应能力和思维能力。
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- 看综艺 -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden card-effect">
+                    <div class="h-48 bg-primary/5 flex items-center justify-center">
+                        <i class="fa fa-video-camera text-7xl text-primary"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-3">看综艺</h3>
+                        <p class="text-gray-700">
+                            喜欢看各类综艺节目，尤其是搞笑、真人秀类的，
+                            能缓解学习压力，也能从中感受到不同的人生和故事。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 留言板板块 -->
+        <section id="message" class="scroll-mt-20">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-2">留言板</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-sm p-8 md:p-10 card-effect">
+                <form id="messageForm" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block font-medium mb-2 text-gray-700">你的名字</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入你的名字">
+                        </div>
+                        <div>
+                            <label for="contact" class="block font-medium mb-2 text-gray-700">联系方式 (选填)</label>
+                            <input type="text" id="contact" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="微信/QQ/邮箱等">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="messageContent" class="block font-medium mb-2 text-gray-700">留言内容</label>
+                        <textarea id="messageContent" rows="6" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary" placeholder="请输入你想对我说的话..."></textarea>
+                    </div>
+                    
+                    <div class="flex justify-end">
+                        <button type="submit" class="bg-primary text-white px-8 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors">
+                            提交留言 <i class="fa fa-paper-plane ml-2"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-white shadow-inner py-8 mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex items-center justify-center mb-4">
+                <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary">
+                    <img src="https://picsum.photos/id/40/200/200" alt="猫猫头像" class="w-full h-full object-cover">
+                </div>
+            </div>
+            <p class="mb-2 text-textColor">© 2025 吴起文的个人博客 | 所有权利保留</p>
+            <p class="text-gray-500 text-sm">感谢你的访问，祝你生活愉快</p>
+        </div>
+    </footer>
+</body>
+</html>

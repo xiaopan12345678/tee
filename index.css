@@ -1,0 +1,16 @@
+@layer utilities {
+    .content-auto {
+        content-visibility: auto;
+    }
+    .nav-active {
+         @apply text-primary border-b-2 border-primary;
+    }
+    .card-effect {
+        @apply transition-all duration-300 hover:shadow-md hover:-translate-y-1;
+    }
+}
+/* 全局背景设置为浅白色 */
+body {
+    background-color: #F8FAFC;
+    color: #333333;
+}
